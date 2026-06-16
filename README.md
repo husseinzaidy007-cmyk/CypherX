@@ -1,29 +1,113 @@
-<h1 align="center"> 𝐂𝐘𝐏𝐇𝐄𝐑 𝐗 </h1>
+# eFootball Market Hub
 
-<p align="center">
-  <a href="https://github.com/Dark-Xploit/CypherX">
-    <img alt="CypherX docs" height="350" src="https://i.ibb.co/nqsRcKDB/Xploader4.jpg">
-  </a>
-</p>
-    
-</a>
-</p>
-<p align="center">
-<a href="https://github.com/Dark-Xploit"><img title="Author" src="https://img.shields.io/badge/CypherX-darkgreen?style=for-the-badge&logo=whatsapp"></a>
-<p/>
+A modern, secure, mobile-first web application for buying, selling, and exchanging eFootball accounts.
 
-<p align="center">
-    <strong>1. FORK REPOSITORY</strong>
-  <br>
-    <a href="https://github.com/Dark-Xploit/CypherX/fork" target="_blank">
-        <img alt="Fork Repo" src="https://img.shields.io/badge/Fork%20Repo-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkblue"/>
-    </a>
-</p>
+## Features
 
-<p align="center">
-    <strong>2. SESSION ID & DEPLOYMENTS</strong>
-    <br>
-    <a href="https://www.cypherx.space/" target="_blank">
-        <img alt="WEBSITE" src="https://img.shields.io/badge/Let%27s_Go-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkred&color=darkred"/>
-    </a>
-</p>
+### User Features
+- 🏠 Modern Home Page with featured accounts and trending items
+- 🔐 Secure user authentication and profile management
+- 🛒 Advanced marketplace with filtering and search
+- 💰 Sell your accounts with easy submission system
+- 💬 Real-time chat with admins and sellers
+- ⭐ Reviews and ratings system
+- 📱 Mobile-first responsive design
+- 🌙 Dark/Light mode toggle
+- 🌍 Multi-language support
+
+### Admin Features
+- 📊 Comprehensive admin dashboard
+- 📥 Admin inbox for account submissions
+- 👥 User management
+- 📈 Analytics and statistics
+- 🔐 Login tracking and security logs
+- 💬 Live chat with users
+- 📰 News and stats center management
+- 🎯 Premium features management
+
+### Security
+- JWT authentication
+- Email verification
+- Two-factor authentication for admins
+- Anti-spam protection
+- Fraud reporting system
+- Secure file uploads
+
+## Tech Stack
+
+### Frontend
+- Next.js 14
+- React 18
+- TailwindCSS
+- Zustand (State Management)
+- Socket.io (Real-time chat)
+- TypeScript
+
+### Backend
+- Node.js
+- Express.js
+- PostgreSQL
+- Prisma ORM
+- JWT
+- Socket.io
+- Multer (File uploads)
+
+## Project Structure
+
+```
+├── frontend/          # Next.js frontend application
+├── backend/           # Express.js backend API
+├── database/          # Database schema and migrations
+└── docs/              # Documentation
+```
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+
+- PostgreSQL 14+
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repo-url>
+cd efootball-market-hub
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Setup environment variables:
+```bash
+cp .env.example .env.local
+```
+
+4. Setup database:
+```bash
+cd backend
+npm run prisma:migrate
+```
+
+5. Run development servers:
+```bash
+npm run dev
+```
+
+Frontend: http://localhost:3000
+Backend API: http://localhost:5000
+
+## Documentation
+
+See `/docs` for detailed documentation on:
+- API endpoints
+- Database schema
+- Authentication flow
+- Deployment instructions
+
+## License
+
+MIT
